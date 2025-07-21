@@ -1,64 +1,83 @@
-# 👋 Welcome to My GitHub Profile!
-
-## 🚀 About Me  
-Hi! I am a **Full-Stack Developer** and **Data Enthusiast** passionate about creating impactful web applications and analyzing data to drive insights. I specialize in:  
-
-- 🖌 **Front-End Development**: Crafting responsive and interactive UIs with **HTML**, **CSS**, **JavaScript**, and **React.js**.  
-- ⚙️ **Back-End Development**: Building robust APIs with **Node.js** and **Express.js**.  
-- 🗄️ **Databases**: Expertise in **MongoDB**, **MySQL**, and data modeling.  
-- 📊 **Data Analysis**: Experienced in SQL, Python, and data visualization tools.  
+# 👋 Hello, I'm Akhil!  
+### 🚀 Data Scientist | 📊 Data Analyst | 🐍 Python Developer
 
 ---
 
-## 🛠️ Technologies & Tools  
+## 🧠 About Me  
 
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%237952b3.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+I'm a passionate **Data Enthusiast** who thrives on turning raw data into meaningful insights and impactful solutions. I love blending analytical thinking with Python coding to build models, automate tasks, and help drive better decisions.
+
+### 👨‍💻 What I Do:
+- 🔍 **Data Analysis & Visualization** — Using Python, Pandas, SQL, Matplotlib, Seaborn  
+- 🤖 **Machine Learning & Prediction Models** — scikit-learn, XGBoost, TensorFlow  
+- 🐍 **Python Automation & Scripts** — Data pipelines, processing scripts, Flask APIs  
+- 🗃️ **Databases** — SQL for querying, MongoDB for NoSQL storage  
+- 📈 **Storytelling with Data** — Dashboards & reports for non-technical stakeholders  
 
 ---
 
-## 🔥 GitHub Stats  
+## 🔧 Tech Stack & Tools  
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=YourUsername&theme=radical&hide_border=true)  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=radical&hide_border=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact&theme=radical&hide_border=true)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/-Matplotlib-0084b0?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/-Seaborn-00CED1?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
 ## 🌟 Featured Projects  
 
-### 🌐 [My Portfolio Website](#)
-> **Tech Stack**: React.js, Node.js, MongoDB  
-> A fully responsive portfolio website showcasing my projects and skills.
-
-### 📊 [Data Analysis Dashboard](#)
-> **Tech Stack**: Python, SQL, Dash  
-> Interactive dashboards for visualizing real-world datasets.
-
-### 🛍️ [E-Commerce App](#)
-> **Tech Stack**: React.js, Node.js, MySQL  
-> An e-commerce platform with advanced filtering and cart management.
+### 🌾 Crop Yield Prediction  
+> **Tech**: Python, Pandas, Scikit-learn  
+Predicts agricultural output based on historical and environmental data.  
+[🔗 View Project](#)
 
 ---
 
-## 📫 Let's Connect!  
+### 🏡 Home Rent Price Analysis  
+> **Tech**: Python, SQL, Matplotlib  
+Analyzes property listings to estimate fair market rental prices.  
+[🔗 View Project](#)
 
-- 🌐 [Portfolio Website](#)  
-- 💼 [LinkedIn](https://linkedin.com/in/YourProfile)  
-- 🐦 [Twitter](https://twitter.com/YourProfile)  
+---
+
+### 📈 Customer Behavior Analytics  
+> **Tech**: Python, Seaborn, Plotly  
+Explores customer activity and trends using EDA and clustering techniques.  
+[🔗 View Project](#)
+
+---
+
+### 🏥 AI-Powered Health Tracker  
+> **Tech**: Python, Flask, ML Models  
+Predicts health metrics using wearable data and machine learning.  
+[🔗 View Project](#)
+
+---
+
+## 📊 GitHub Stats  
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact&theme=radical)  
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=YourUsername&theme=radical)
+
+---
+
+## 📫 Let’s Connect  
+
+- 🌐 Portfolio: [YourPortfolio.com](#)  
+- 💼 LinkedIn: [linkedin.com/in/YourProfile](https://linkedin.com/in/YourProfile)  
+- 🐦 Twitter: [@YourHandle](https://twitter.com/YourHandle)  
 - 📧 Email: YourEmail@example.com  
 
 ---
 
-### 🌈 Fun Fact  
-"Great code isn't just written; it's crafted!"
+> 🧩 *“Data tells stories, and I love decoding them.”*  
 
-- ⚡ Fun fact: ...
 
