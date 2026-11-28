@@ -1,83 +1,60 @@
-# 👋 Hello, I'm Akhil!  
-### 🚀 Data Scientist | 📊 Data Analyst | 🐍 Python Developer
+# Hello, I'm CHANGEME
+<a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
----
+[Brief Introduction - Remove this afterwards]
 
-## 🧠 About Me  
+I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
 
-I'm a passionate **Data Enthusiast** who thrives on turning raw data into meaningful insights and impactful solutions. I love blending analytical thinking with Python coding to build models, automate tasks, and help drive better decisions.
+## Objective
+[Provide Objective - Remove this afterwards]]
 
-### 👨‍💻 What I Do:
-- 🔍 **Data Analysis & Visualization** — Using Python, Pandas, SQL, Matplotlib, Seaborn  
-- 🤖 **Machine Learning & Prediction Models** — scikit-learn, XGBoost, TensorFlow  
-- 🐍 **Python Automation & Scripts** — Data pipelines, processing scripts, Flask APIs  
-- 🗃️ **Databases** — SQL for querying, MongoDB for NoSQL storage  
-- 📈 **Storytelling with Data** — Dashboards & reports for non-technical stakeholders  
+My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
 
----
+## Skills
+[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
 
-## 🔧 Tech Stack & Tools  
+| Skill                                         | Associated Project         |
+|-----------------------------------------------|----------------------------|
+| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
+| Security Automation with Shuffle SOAR         | SOC Automation Lab|
+| Incident Response Planning and Execution      | SOC Automation Lab|
+| Case Management with TheHive                  | SOC Automation Lab|
+| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-0084b0?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/-Seaborn-00CED1?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+## Tools
+[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
 
----
+### Network
+<div>
+    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
+</div>
 
-## 🌟 Featured Projects  
+### Endpoint
+<div>
+    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
+</div>
 
-### 🌾 Crop Yield Prediction  
-> **Tech**: Python, Pandas, Scikit-learn  
-Predicts agricultural output based on historical and environmental data.  
-[🔗 View Project](#)
+### SIEM
+<div>
+    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
+</div>
 
----
+## Certifications
+[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+<div>
+<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
+</div>
 
-### 🏡 Home Rent Price Analysis  
-> **Tech**: Python, SQL, Matplotlib  
-Analyzes property listings to estimate fair market rental prices.  
-[🔗 View Project](#)
-
----
-
-### 📈 Customer Behavior Analytics  
-> **Tech**: Python, Seaborn, Plotly  
-Explores customer activity and trends using EDA and clustering techniques.  
-[🔗 View Project](#)
-
----
-
-### 🏥 AI-Powered Health Tracker  
-> **Tech**: Python, Flask, ML Models  
-Predicts health metrics using wearable data and machine learning.  
-[🔗 View Project](#)
-
----
-
-## 📊 GitHub Stats  
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact&theme=radical)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=YourUsername&theme=radical)
-
----
-
-## 📫 Let’s Connect  
-
-- 🌐 Portfolio: [YourPortfolio.com](#)  
-- 💼 LinkedIn: [linkedin.com/in/YourProfile](https://linkedin.com/in/YourProfile)  
-- 🐦 Twitter: [@YourHandle](https://twitter.com/YourHandle)  
-- 📧 Email: YourEmail@example.com  
-
----
-
-> 🧩 *“Data tells stories, and I love decoding them.”*  
-
-
+## Projects
+- Detection Lab
+- SOC Automation Project
